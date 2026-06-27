@@ -1,0 +1,29 @@
+# Зависимости
+node_modules/
+
+# Переменные окружения (секреты)
+.env
+backend/.env
+
+# База данных SQLite
+*.db
+*.db-shm
+*.db-wal
+
+# Сборка фронтенда
+frontend/dist/
+
+# Временные / служебные файлы
+*.tmp
+*.timestamp-*.mjs
+.~lock.*#
+*.bak.docx
+*.bak.pptx
+
+# Логи
+*.log
+npm-debug.log*
+
+# Системные
+.DS_Store
+Thumbs.db
